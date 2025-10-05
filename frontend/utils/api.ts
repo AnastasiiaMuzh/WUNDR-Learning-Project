@@ -1,5 +1,7 @@
 export const API = (process.env.NEXT_API_PRODUCTION || 'http://localhost:8000').replace(/\/$/, '');
 
+//Test
+
 export function determineEnv() {
     let baseURL: string = ""
 
